@@ -9,9 +9,9 @@
 A Small HTML JavaScript Library which can be used to create Excel Spreadsheets 
 from HTML Tables.  
 
-[Live Demo](https://rawgit.com/ecscstatsconsulting/js-excel-generator/master/demo.htm)
+[Live Demo](https://raw.githack.com/ecscltd/js-excel-generator/master/demo.htm)
 
-If you are using the Chrome Web Browser, check out our [Chrome App](https://chrome.google.com/webstore/detail/excel-generator/ppeejofkpebeikjaalhlmlmhldkhbgih) that implements this library.  You can use this app to see if the js-excel-generator is right for your project.  The Chrome App is also an open source project, you can view the source code [here](https://github.com/ecscstatsconsulting/chrome-excel-generator)
+If you are using the Chrome Web Browser, check out our [Chrome App](https://chrome.google.com/webstore/detail/excel-generator/ppeejofkpebeikjaalhlmlmhldkhbgih) that implements this library.  You can use this app to see if the js-excel-generator is right for your project.  The Chrome App is also an open source project, you can view the source code [here](https://github.com/ecscltd/chrome-excel-generator)
 
 The project is still very early in development, more updates will follow shortly.
 
@@ -81,9 +81,9 @@ The following options are current available:
 
 **file_name** - File name of the Excel Output
 
-**column_formats** - Array of column formats (see [demo](https://rawgit.com/ecscstatsconsulting/js-excel-generator/master/demo.htm) for more info).  For a list of column formats see [ExcelDataFormats.md](ExcelDataFormats.md)
+**column_formats** - Array of column formats (see [demo](https://raw.githack.com/ecscltd/js-excel-generator/master/demo.htm) for more info).  For a list of column formats see [ExcelDataFormats.md](ExcelDataFormats.md)
 
-**exclude_selector** - jquery selector of cells to exclude from output in to Excel. NOTE: all cells along a column of the table must be excluded, otherwise the output spreadsheet will be broken.  See the last example in the [demo](https://rawgit.com/ecscstatsconsulting/js-excel-generator/master/demo.htm) for more info. 
+**exclude_selector** - jquery selector of cells to exclude from output in to Excel. NOTE: all cells along a column of the table must be excluded, otherwise the output spreadsheet will be broken.  See the last example in the [demo](https://raw.githack.com/ecscltd/js-excel-generator/master/demo.htm) for more info. 
 
 ## Dependencies
 The code uses jQuery, jszip.js and FileSaver.js.  For ease of use, these libraries 
